@@ -1,13 +1,13 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Vertical Hotbar Pocket (0.1.26)",
+    "name": "Vertical Hotbar Pocket (0.1.27)",
     "description": "Full vanilla HUD + vertical hotbar. Vertical hotbar on the right side of the screen for Pocket UI. 9 slots top to bottom. Tested target: iPad.",
     "uuid": "55218d7d-58ca-435d-ba29-cd6af63825f4",
     "version": [
       0,
       1,
-      26
+      27
     ],
     "min_engine_version": [
       1,
